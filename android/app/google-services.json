@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "900990775409",
+    "project_id": "condogate-ed1cb",
+    "storage_bucket": "condogate-ed1cb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:900990775409:android:8331cc88630f7c84322bd0",
+        "android_client_info": {
+          "package_name": "com.condogate.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCcplhH0fLjSh7BrpUQ3a3LzC5C4_bej8A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:900990775409:android:175f672a6634528b322bd0",
+        "android_client_info": {
+          "package_name": "com.condogate.condogate_nuevo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCcplhH0fLjSh7BrpUQ3a3LzC5C4_bej8A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

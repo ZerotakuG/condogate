@@ -1,0 +1,5 @@
+Email: admin@condogate.com
+Contraseña: Admin123*
+
+cd C:\Users\fredd\Desktop\condogate_nuevo
+flutter run -d chrome
